@@ -108,7 +108,7 @@ const PostScreen = ({ onNavigateToAuthor }) => {
       <Text style={styles.title}>🚀 Будущее ИИ: тренды 2026</Text>
 
       <Image
-        source={require('./images/AI_future-banner1.webp')}
+        source={require('./images/AI_future-banner1.jpg')}
         style={styles.image}
         resizeMode="cover" // contain/ stretch
         onError={() => console.log('Ошибка загрузки изображения')}

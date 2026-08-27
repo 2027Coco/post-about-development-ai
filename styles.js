@@ -23,7 +23,7 @@ export const styles = StyleSheet.create({
 
   image: {
     width: '100%',
-    aspectRatio: 1496 / 240, // 6, 23333
+    aspectRatio: 1000 / 435,
     borderRadius: 16,
     marginBottom: 20,
     backgroundColor: '#e2e8f0',
